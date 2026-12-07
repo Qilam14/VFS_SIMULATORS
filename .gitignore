@@ -1,0 +1,3 @@
+virtual_disk/
+__pycache__/
+*.pyc
